@@ -1,8 +1,8 @@
 """Verbose, instructor-paced trace output for the CLI demo.
 
 Every network request/response and every decoded token is printed via the
-`emit`/`request`/`response` helpers below, in the "-> / <-" style used by
-the internal CreatorCraft CIMD client. `phase()` prints a section header
+`emit`/`request`/`response` helpers below, in the "-> / <-" style familiar
+from verbose HTTP client tracing. `phase()` prints a section header
 and, unless auto-paced, waits for Enter before returning -- this is what
 lets an instructor drive a live walkthrough at their own pace rather than
 having the whole flow scroll past in under a second.

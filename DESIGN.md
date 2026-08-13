@@ -60,11 +60,10 @@ downstream backend service.
 - RFC 8707 — Resource Indicators for OAuth 2.0 (the `aud` audience
   restriction pattern this demo applies to *every* issued token, not just
   exchanged ones — see "Audience restriction" below)
-- Internal precedent: `CreatorCraftChainlitApplication`
-  (`src/amzn_creator_craft_chainlit_application/oauth_cimd.py`) — verbose
-  `→`/`←` trace logging pattern, discovery-via-401 pattern, adapted here for
-  the CLI's teaching output style (this demo differs by using PKCE-only
-  instead of KMS-backed `private_key_jwt`).
+- Design inspiration: a verbose `→`/`←` trace logging pattern and a
+  discovery-via-401 pattern, adapted here for the CLI's teaching output
+  style (this demo differs by using PKCE-only instead of KMS-backed
+  `private_key_jwt`).
 
 ## Architecture
 
