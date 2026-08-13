@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+cdk.out/
+*.egg-info/
+.env
+cli/config.generated.json
+infra/outputs.json
+.DS_Store
